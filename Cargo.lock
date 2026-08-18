@@ -1018,9 +1018,9 @@ dependencies = [
 
 [[package]]
 name = "resonate-sdk"
-version = "0.5.0"
+version = "0.6.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "07f1099d41427485817b36cf4b4db36f5566d4b7f66e83147e924073d4167a6b"
+checksum = "6793afe1c711cf2680dbc99d77b50271bccae85d68e345d8a3e5c037ba6d7304"
 dependencies = [
  "async-trait",
  "base64",
